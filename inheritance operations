@@ -1,0 +1,48 @@
+class Student:
+    def get_details(self):
+        self.name = input("Enter Student Name: ")
+        self.rollno = int(input("Enter Roll Number: "))
+        self.department = input("Enter Department: ")
+        self.year = int(input("Enter Year: "))
+
+    def display_details(self):
+        print("\n----- STUDENT DETAILS -----")
+        print("Student Name:", self.name)
+        print("Roll Number:", self.rollno)
+        print("Department:", self.department)
+        print("Year:", self.year)
+
+
+class Marks(Student):
+    def get_marks(self):
+        print("\nEnter Subject Marks")
+        self.m1 = int(input("Enter Python Mark: "))
+        self.m2 = int(input("Enter Java Mark: "))
+        self.m3 = int(input("Enter C++ Mark: "))
+
+    def calculate(self):
+        self.total = self.m1 + self.m2 + self.m3
+        self.average = self.total / 3
+
+    def display_result(self):
+        print("\n----- STUDENT RESULT -----")
+        print("Python Mark:", self.m1)
+        print("Java Mark:", self.m2)
+        print("C++ Mark:", self.m3)
+        print("Total Marks:", self.total)
+        print("Average Marks:", self.average)
+
+        if self.average >= 50:
+            print("Result: PASS")
+        else:
+            print("Result: FAIL")
+
+
+obj = Marks()
+
+obj.get_details()
+obj.get_marks()
+obj.calculate()
+
+obj.display_details()
+obj.display_result()
