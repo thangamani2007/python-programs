@@ -1,0 +1,23 @@
+
+student = {
+    "Name": "Arun",
+    "Roll No": 101,
+    "Mark": 85
+}
+
+print("Original Dictionary:", student)
+
+print("Student Name:", student["Name"])
+
+student["Age"] = 20
+print("After Adding:", student)
+
+student["Mark"] = 90
+print("After Updating:", student)
+
+del student["Age"]
+print("After Deleting:", student)
+
+print("Keys:", student.keys())
+print("Values:", student.values())
+
