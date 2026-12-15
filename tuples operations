@@ -1,0 +1,21 @@
+
+t = ("Apple", "Banana", "Mango", "Apple", "Orange")
+
+print("Original Tuple:", t)
+print("First Element:", t[0])
+print("Last Element:", t[-1])
+print("Length:", len(t))
+print("Slicing:", t[1:4])
+print("Count of Apple:", t.count("Apple"))
+print("Index of Mango:", t.index("Mango"))
+
+
+t1 = (10, 20, 30)
+t2 = (40, 50, 60)
+print("Concatenation:", t1 + t2)
+
+
+print("Tuple Elements:")
+for i in t:
+    print(i)
+
